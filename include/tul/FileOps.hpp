@@ -13,4 +13,4 @@ namespace tul {
 
     std::string ReadFile(const std::filesystem::path& path);
 
-}
+} // namespace tul

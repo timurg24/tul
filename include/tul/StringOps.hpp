@@ -27,4 +27,4 @@ namespace tul {
     void SetLocalizationData(const std::filesystem::path& path);
     void SetLocale(const std::string& locale);
     std::string GetLocaleString(const std::string& key);
-}
+} // namespace tul

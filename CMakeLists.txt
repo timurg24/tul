@@ -10,6 +10,7 @@ add_library(tul STATIC
     src/ErrorOps.cpp
     src/FileOps.cpp
     src/StringOps.cpp
+    src/Config/INIOps.cpp
 )
 
 target_compile_features(tul PUBLIC cxx_std_17)

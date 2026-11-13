@@ -26,5 +26,6 @@ namespace tul {
     void Print(const std::vector<std::string>& message);
     void Alert(const std::vector<std::string>& message);
     [[noreturn]] void FatalError(const std::vector<std::string>& message);
-}
+    
+} // namespace tul
 

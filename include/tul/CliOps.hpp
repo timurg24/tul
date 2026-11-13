@@ -20,4 +20,4 @@ namespace tul {
 
     std::string GetValue(const std::string& key);
 
-}
+} // namespace tul
