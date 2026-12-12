@@ -2,7 +2,10 @@
 
 /**
  * CliOps
+ * 
  * Provides command line argument interfaces
+ * 
+ * Copyright (c) 2026 Timur Gabdrakhmanov.
  */
 
 // std

@@ -2,7 +2,10 @@
 
 /**
  * StringOps
+ * 
  * Manages strings
+ * 
+ * Copyright (c) 2026 Timur Gabdrakhmanov.
  */
 
 // std

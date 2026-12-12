@@ -2,7 +2,10 @@
 
 /**
  * FileOps
- * Handles files
+ * 
+ * Handles files 
+ * 
+ * Copyright (c) 2026 Timur Gabdrakhmanov.
  */
 
 // std

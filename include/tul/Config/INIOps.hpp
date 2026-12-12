@@ -2,7 +2,10 @@
 
 /**
  * INIOps
+ * 
  * Reads .ini config files
+ * 
+ * Copyright (c) 2026 Timur Gabdrakhmanov.
  */
 
 // std

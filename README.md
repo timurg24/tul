@@ -1,8 +1,6 @@
 # Timur's Utility Library (tul)
 
-A set of helper functions that eliminate the need to rewrite some common functions you might find in most programs.
-
-Full documentation for each module is in the [`docs/`](docs/README.md) folder.
+A set of helper functions that are useful for any application, but geared towards game dev.
 
 ## Features
 
@@ -11,3 +9,7 @@ Full documentation for each module is in the [`docs/`](docs/README.md) folder.
 - FileOps - Simple file reading interface
 - StringOps - String manipulation interface
 - Config/INIOps - INI configuration file reader
+
+## License
+
+This project uses the MIT license and third party open source libraries.

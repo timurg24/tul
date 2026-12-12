@@ -2,7 +2,12 @@
 
 /**
  * ErrorOps
+ * 
  * Provides error logging functions
+ * 
+ * TODO: Remove? Even I probably won't use this...
+ * 
+ * Copyright (c) 2026 Timur Gabdrakhmanov.
  */
 
 // std
