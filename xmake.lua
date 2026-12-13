@@ -14,4 +14,6 @@ target("tul")
         "src/Config/INIOps.cpp"
     )
 
+    add_headerfiles("include/(**.hpp)")
+
     add_includedirs("include", {public = true})
