@@ -9,10 +9,14 @@ Currently, it's simple enough to not need a documentation, just look at the head
 - OOP-focused
 - C++17
 
-## Classes
+## Features
 
-- `tul::Cli` - CLI helper
-- `tul::File` - Static and non-static file reading helper
+- `tul/cli.hpp`
+  - `tul::Cli` - CLI helper
+- `tul/file.hpp`
+  - `tul::File` - Static and non-static file reading helper
+- `tul/string.hpp`
+  - `tul::SplitString()` - Function that splits a string into a vector
 
 ## License
 
