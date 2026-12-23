@@ -1,3 +1,5 @@
 .clangd
 .xmake/
 build/
+.vscode/
+NUCL3@RLAUNCHC0DE.txt
