@@ -1,17 +1,10 @@
+-- SPDX-License-Identifier: BSD-3-Clause
+-- Copyright (C) 2026 Timur Gabdrakhmanov
+
 set_project("tul")
 set_languages("cxx17")
 
-add_rules("mode.debug", "mode.release")
-
 target("tul")
-    set_kind("static")
-
-    add_files(
-        "src/CliOps.cpp",
-        "src/ErrorOps.cpp",
-        "src/FileOps.cpp",
-        "src/StringOps.cpp",
-        "src/Config/INIOps.cpp"
-    )
-
+    set_kind("headeronly")
+    add_headerfiles("include/(tul/**.hpp)")
     add_includedirs("include", {public = true})
