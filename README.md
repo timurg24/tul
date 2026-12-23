@@ -4,6 +4,8 @@ A header-only library that provides useful features to any application.
 
 Currently, it's simple enough to not need a documentation, just look at the header files.
 
+In the future I will add a documentation and examples and tests and whatever libraries need.
+
 ## About
 
 - OOP-focused

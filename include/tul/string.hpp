@@ -12,7 +12,7 @@ namespace tul
     /// @param source String
     /// @param delimeter Delimeter
     /// @return Split contents
-    std::vector<std::string> SplitString(const std::string& source, char delimeter)
+    inline std::vector<std::string> SplitString(const std::string& source, char delimeter)
     {
         std::vector<std::string> result;
         std::string acc;
