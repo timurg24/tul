@@ -20,7 +20,7 @@ In the future I will add a documentation and examples and tests and whatever lib
 - `tul/string.hpp`
   - `tul::SplitString()` - Function that splits a string into a vector
 - `tul/hash.hpp`
-  - `tul::FNV1a()` - Hashes a string using the FNV-1a algorith
+  - `tul::FNV1a()` - Hashes a string using the FNV-1a algorithm
 
 ## License
 
