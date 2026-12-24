@@ -103,8 +103,40 @@ namespace tul
             byteCache = true;
             return byteContents;
         }
+
+        /// @brief Reads some bytes from the file
+        /// @param offset Byte offset
+        /// @param size How much to read
+        /// @param data Data
+        void ReadBytes(size_t offset, size_t size, std::vector<uint8_t>& data)
+        {
+            if(byteCache)
+            {
+                if(offset > byteContents.size() || size > byteContents.size() - offset)
+                {
+                    data.clear();
+                    return;
+                }
+
+                data.assign(
+                    byteContents.begin() + offset,
+                    byteContents.begin() + offset + size
+                );
+                return;
+            }
+            
+            if(currentPath.empty() || !read.good() || !read.is_open()) data.clear();
+
+
+            read.seekg(offset, std::ios::beg);
+            data.resize(size);
+            read.read(
+                reinterpret_cast<char*>(data.data()),
+                data.size()
+            );
+        }
+
     private:
-        size_t bytePosition = 0;
         std::filesystem::path currentPath = "";
         std::ifstream read;
 
